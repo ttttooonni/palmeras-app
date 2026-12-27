@@ -1,24 +1,19 @@
 {
   "id": "./",
-  "name": "Palmeras · Nómina, convenio y noticias",
-  "short_name": "Palmeras",
-  "description": "Una sola app con nómina, convenio de hostelería de Las Palmas, frases del hotel y noticias laborales.",
-  "lang": "es-ES",
-  "dir": "ltr",
+  "name": "Tablón Palmeras · UGT",
+  "short_name": "Tablón",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait",
-  "theme_color": "#E2001A",
-  "background_color": "#F4F5F7",
-  "categories": ["productivity", "education", "utilities"],
+  "lang": "es",
+  "theme_color": "#c8102e",
+  "background_color": "#f4f4f2",
   "icons": [
-    { "src": "./icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
-  ],
-  "shortcuts": [
-    { "name": "Nómina", "url": "./index.html#/nomina" },
-    { "name": "Convenio", "url": "./index.html#/convenio" },
-    { "name": "Frases", "url": "./index.html#/palmeras" },
-    { "name": "Noticias", "url": "./index.html#/noticias" }
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
   ]
 }
