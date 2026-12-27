@@ -1,4 +1,4 @@
-const PREFIX='palmeras-elecciones-v',CACHE=PREFIX+'3.0.0',CORE=['./','./index.html','./styles.css','./app.js','./manifest.webmanifest','./icon.svg','./data.json'];
+const PREFIX='palmeras-elecciones-v',CACHE=PREFIX+'3.1.0',CORE=['./','./index.html','./styles.css','./app.js','./i18n.js','./manifest.webmanifest','./icon.svg','./data.json'];
 const base=new URL(self.registration.scope);
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith(PREFIX)&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
