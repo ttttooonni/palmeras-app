@@ -1,90 +1,9 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#E2001A">
-  <meta name="description" content="Palmeras App: nómina, convenio de hostelería, frases del hotel y noticias laborales en una sola aplicación.">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-title" content="Palmeras">
-  <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="./icons/icon.svg">
-  <link rel="stylesheet" href="./styles.css">
-  <title>Palmeras · App</title>
-</head>
-<body>
-  <header class="top">
-    <div class="brand">
-      <span class="logo" aria-hidden="true">P</span>
-      <div>
-        <strong>Palmeras</strong>
-        <small id="screenTitle">Inicio</small>
-      </div>
-    </div>
-    <button type="button" class="ghost" id="installBtn" hidden>Instalar</button>
-  </header>
-
-  <main id="home" class="screen is-on">
-    <section class="hero">
-      <p class="eyebrow">UGT · Hotel Palmeras</p>
-      <h1>Cuatro herramientas,<br><em>una app.</em></h1>
-      <p>Nómina, convenio, frases para el turno e información laboral. Instálala en el móvil y úsala a una mano.</p>
-    </section>
-
-    <nav class="cards" aria-label="Módulos">
-      <button type="button" class="card" data-go="nomina">
-        <span class="ico">€</span>
-        <span>
-          <strong>Nómina</strong>
-          <small>Conceptos, cálculo y errores habituales</small>
-        </span>
-      </button>
-      <button type="button" class="card" data-go="convenio">
-        <span class="ico">§</span>
-        <span>
-          <strong>Convenio</strong>
-          <small>Hostelería Las Palmas · permisos y salarios</small>
-        </span>
-      </button>
-      <button type="button" class="card" data-go="palmeras">
-        <span class="ico">☷</span>
-        <span>
-          <strong>Frases Palmeras</strong>
-          <small>Español, inglés, alemán, francés, polaco, italiano</small>
-        </span>
-      </button>
-      <button type="button" class="card" data-go="noticias">
-        <span class="ico">●</span>
-        <span>
-          <strong>Noticias</strong>
-          <small>BOE, Canarias, convenios y UGT</small>
-        </span>
-      </button>
-    </nav>
-
-    <section class="hint">
-      <p>Si un módulo no carga, ábrelo en pestaña nueva. GitHub Pages tiene que estar activo en cada repo.</p>
-      <p class="offline" id="netStatus" hidden>Sin conexión. El inicio sigue disponible; los módulos dependen de su propia caché.</p>
-    </section>
-  </main>
-
-  <section id="frameWrap" class="screen frame-wrap" hidden>
-    <div class="frame-bar">
-      <button type="button" id="backHome">← Inicio</button>
-      <a id="openTab" href="#" target="_blank" rel="noopener">Abrir solo</a>
-    </div>
-    <iframe id="moduleFrame" title="Módulo" src="about:blank"></iframe>
-  </section>
-
-  <nav class="tabbar" aria-label="Secciones">
-    <button type="button" class="tab is-on" data-go="home">Inicio</button>
-    <button type="button" class="tab" data-go="nomina">Nómina</button>
-    <button type="button" class="tab" data-go="convenio">Convenio</button>
-    <button type="button" class="tab" data-go="palmeras">Frases</button>
-    <button type="button" class="tab" data-go="noticias">Noticias</button>
-  </nav>
-
-  <script src="./app.js"></script>
-</body>
-</html>
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#c8102e"><title>Tablón Palmeras · UGT</title><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icons/icon.svg"><link rel="stylesheet" href="./styles.css"></head><body>
+<header><a class="brand" href="#/inicio"><span class="mark">TP</span><span>Tablón Palmeras<small>UGT Palmeras</small></span></a><button id="install" hidden>Instalar</button></header>
+<main id="home"><section class="intro"><p class="kicker">UGT PALMERAS</p><h1>Tu trabajo.<br>Tu información.</h1><p>Herramientas y actualidad laboral para la plantilla.</p></section>
+<a class="hero" href="./elecciones/"><span>ESPECIAL ELECCIONES · ABRIL 2027</span><h2>Elecciones sindicales</h2><p>Historia, candidatura, calendario y derechos.</p><strong>Acceder al espacio electoral →</strong><small>Mes previsto de campaña · fecha de votación sin confirmar</small></a>
+<h2>Herramientas</h2><div class="cards" id="modules"></div><h2>Información sindical</h2><div class="cards"><a class="card" href="./elecciones/#historia"><b>Memoria sindical</b><span>Historia y acuerdos documentados</span></a><a class="card" href="./elecciones/#gestion"><b>Gestión sindical</b><span>Actuaciones y documentación</span></a><a class="card" href="https://www.tiktok.com/@tablon_palmeras" target="_blank" rel="noopener noreferrer"><b>Tablón TV</b><span>Canal de TikTok</span></a><a class="card" href="./elecciones/#documentos"><b>Documentación</b><span>Fuentes laborales y electorales</span></a></div>
+<p class="notice">CompañerIA: pendiente de incorporar el enlace autorizado al GPT. Este portal no recoge nóminas, datos personales ni intención de voto.</p></main>
+<main id="module" hidden><div class="framebar"><a href="#/inicio">← Inicio</a><a id="open" target="_blank" rel="noopener noreferrer">Abrir en otra pestaña ↗</a></div><iframe id="frame" title="Herramienta laboral" src="about:blank"></iframe><p class="notice">Si no carga, utiliza el enlace para abrirlo directamente. Cada herramienta depende de su propia publicación y caché.</p></main>
+<p id="status" role="status" class="notice global"></p>
+<nav class="bottom" aria-label="Navegación"><a href="#/inicio">Inicio</a><a href="#/noticias">Noticias</a><a href="./elecciones/">Elecciones</a><a href="#/convenio">Convenio</a></nav><script src="./app.js" defer></script></body></html>

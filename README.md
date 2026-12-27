@@ -1,32 +1,15 @@
-# Palmeras App
+# Tablón Palmeras · UGT
+Portal PWA para la plantilla y PWA independiente en `elecciones/` (manifest y service worker con alcance propio). Sin backend, sin registro personal y sin recogida de datos de voto.
 
-PWA que junta en una sola aplicación cuatro repos de [ttttooonni](https://github.com/ttttooonni):
+## Publicación
+GitHub Pages: main / raíz. El portal conserva enlaces a nomina, convenio, palmeras, noticias-laborales y tablon_palmeras. Cada módulo requiere su propia publicación. El portal no modifica su automatización.
+La app electoral tiene su propia URL: https://ttttooonni.github.io/palmeras-app/elecciones/
 
-| Pestaña | Repo | Qué hace |
-|---|---|---|
-| Nómina | [nomina](https://github.com/ttttooonni/nomina) | Explica la nómina de hostelería |
-| Convenio | [convenio](https://github.com/ttttooonni/convenio) | Convenio de hostelería de Las Palmas |
-| Frases | [palmeras](https://github.com/ttttooonni/palmeras) | HotelTalk: frases ES/EN/DE/FR/PL/IT |
-| Noticias | [noticias-laborales](https://github.com/ttttooonni/noticias-laborales) | BOE, Canarias, convenios, UGT |
+## Contenidos electorales
+Editar `elecciones/data.json`. Abril 2027 es horizonte de campaña, no convocatoria confirmada. Mantener official_date y official_source nulos hasta tener documentación oficial. Los arrays candidates, agenda, results, actions reciben fichas con title, summary, source y url HTTPS. Resultados solo de actas; candidaturas y actuaciones únicamente autorizadas. No publicar censos, nombres sin autorización, datos de afiliación o intenciones de voto. Las fuentes históricas y normativas se separan de los comunicados UGT.
 
-También se usa el tablón [tablon_palmeras](https://github.com/ttttooonni/tablon_palmeras) como fuente hermana del feed.
+CompañerIA queda pendiente de URL autorizada. El canal de TikTok enlaza al identificador facilitado por Toni, sin afirmar que se verificó su contenido.
 
-## Publicar
+Actualización: incrementar las versiones de ambos SW al desplegar cambios. Cada caché está aislada por prefijo y ruta. No eliminar cachés de otras apps del mismo origen.
 
-Settings → Pages → Deploy from a branch → `main` → `/ (root)`.
-
-URL prevista:
-
-`https://ttttooonni.github.io/palmeras-app/`
-
-Cada módulo se carga desde su propia GitHub Pages. Activa Pages también en `nomina`, `convenio`, `palmeras` y `noticias-laborales`.
-
-## Instalar en Android
-
-Chrome → menú → **Añadir a la pantalla de inicio**.
-
-En iPhone: Safari → Compartir → Añadir a pantalla de inicio.
-
-## Aviso
-
-Información orientativa. No sustituye el texto del BOP ni el asesoramiento del delegado o delegada.
+Prueba local: `python3 -m http.server 8000` desde la raíz. Abrir / y /elecciones/. No se debe usar file://.

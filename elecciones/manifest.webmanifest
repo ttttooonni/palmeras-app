@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Elecciones · UGT Palmeras",
+  "short_name": "Elecciones",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "lang": "es",
+  "theme_color": "#c8102e",
+  "background_color": "#f4f4f2",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "campaign_month": "2027-04", "official_date": null, "official_source": null,
+  "candidates": [], "agenda": [], "results": [], "actions": [],
+  "history": [
+    {"year":"1985","title":"Apertura del Hotel Riu Palmeras","summary":"Primer hotel de RIU fuera de Baleares, en Playa del Inglés. Contexto histórico empresarial, no un resultado electoral.","source":"RIU · historia corporativa","url":"https://www.riu.com/blog/riu-palmeras-historia-luis-riu/"},
+    {"year":"2018","title":"Acuerdo salarial de camareras de piso","summary":"Un acuerdo entre RIU, UGT, CCOO y Frente Sindical Obrero, homologado judicialmente, incluyó al Palmeras entre los centros afectados. Acuerdo colectivo, no un logro exclusivo de una candidatura.","source":"Auto judicial reproducido por Crónicas de Lanzarote","url":"https://www.cronicasdelanzarote.es/media/cronicasdelanzarote/files/2018/05/18/auto_equiparacion_salarial_riu_las_palmas.pdf"},
+    {"year":"2019","title":"Transformación en RIU Palace Palmeras","summary":"Reforma y reapertura del establecimiento, según la comunicación corporativa de RIU.","source":"RIU · blog corporativo","url":"https://www.riu.com/blog/asi-fue-la-presentacion-en-sociedad-del-hotel-riu-palace-palmeras/"}
+  ],
+  "faq":[
+    {"question":"¿Quién puede votar?","answer":"Con carácter general, trabajadores mayores de 16 años y con al menos un mes de antigüedad. Debe comprobarse la inclusión en el censo de la mesa electoral.","source":"Estatuto de los Trabajadores, art. 69","url":"https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a69"},
+    {"question":"¿El voto es secreto?","answer":"Sí. La elección se realiza mediante voto personal, libre, directo y secreto.","source":"Estatuto de los Trabajadores, arts. 69 y 75","url":"https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a75"},
+    {"question":"¿Puedo votar por correo?","answer":"Existe un procedimiento reglamentario de comunicación a la mesa electoral y remisión del voto. Consulta los plazos e instrucciones oficiales.","source":"Real Decreto 1844/1994, art. 10","url":"https://www.boe.es/buscar/act.php?id=BOE-A-1994-20236#a10"}
+  ],
+  "documents":[
+    {"title":"Estatuto de los Trabajadores","url":"https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430"},
+    {"title":"Reglamento de elecciones sindicales","url":"https://www.boe.es/buscar/act.php?id=BOE-A-1994-20236"},
+    {"title":"Gobierno de Canarias · Registro de actas electorales","url":"https://sede.gobiernodecanarias.org/sede/tramites/6471"}
+  ]
+}
